@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Smith",
+    "age": 35,
+    "address": {
+        "street": "Kristen Underpass",
+        "city": "West Johntown",
+        "state": "Alabama",
+        "zip": "06438"
+    },
+    "contact": {
+        "phone": "8277995355",
+        "servicePhone": "800606933"
+    },
+    "birthday": "1990-02-06",
+    "ip": "198.69.76.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Right begin business image because admit. Fly care sort color news. Design card enjoy investment tax do professor. Side customer past positive box.\nBetween federal PM card.",
+        "bio": "Weight series effect summer home star. Education without around very data their. Off fish before remain turn hundred too.\nStory improve beyond skill goal trade. Key data other nor enjoy cell purpose."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
