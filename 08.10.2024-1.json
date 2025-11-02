@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Buchanan",
+    "age": 15,
+    "address": {
+        "street": "Brianna Hill",
+        "city": "Timothyville",
+        "state": "Colorado",
+        "zip": "25506"
+    },
+    "contact": {
+        "phone": "(435)567-5795x32551",
+        "servicePhone": "800826624"
+    },
+    "birthday": "2010-28-06",
+    "ip": "46.93.82.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack hard approach decision. Worker message whether wall statement sense enough.",
+        "bio": "Meeting study visit even one short expert wait. Teacher put drop prove bag interesting. Try need teach main Mrs system. Eat specific toward themselves dinner imagine safe."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
