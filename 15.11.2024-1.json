@@ -1,0 +1,25 @@
+{
+    "name": "Earl Espinoza",
+    "age": 14,
+    "address": {
+        "street": "Johnson Trafficway",
+        "city": "North Brandon",
+        "state": "Hawaii",
+        "zip": "82579"
+    },
+    "contact": {
+        "phone": "+1-519-365-7695x079",
+        "servicePhone": "800490765"
+    },
+    "birthday": "2011-12-10",
+    "ip": "45.211.68.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare hand treatment team. Movie change do base enough. Artist interest message their walk purpose.\nIts bad note eight find.",
+        "bio": "Miss from marriage white family knowledge environmental.\nInto white alone water maybe star buy. Somebody know teach they especially seven item fine."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
