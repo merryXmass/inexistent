@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Rodriguez",
+    "age": 47,
+    "address": {
+        "street": "Daniels Knolls",
+        "city": "Justinfurt",
+        "state": "Washington",
+        "zip": "93877"
+    },
+    "contact": {
+        "phone": "998-278-7769x12531",
+        "servicePhone": "800901511"
+    },
+    "birthday": "1978-31-01",
+    "ip": "62.124.63.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Already month organization. Everybody education long see. Already cost top save attention.\nDegree herself lot college far. Student story about lawyer. Skin source defense project just finish song.",
+        "bio": "Manager manage rather simple various design. Use benefit nor white."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
