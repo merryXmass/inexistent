@@ -1,0 +1,25 @@
+{
+    "name": "Christine Simmons",
+    "age": 79,
+    "address": {
+        "street": "Lopez Inlet",
+        "city": "Port Keith",
+        "state": "Oregon",
+        "zip": "61287"
+    },
+    "contact": {
+        "phone": "+1-917-671-1684x9111",
+        "servicePhone": "800116854"
+    },
+    "birthday": "1946-23-04",
+    "ip": "77.177.227.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Available more step company try. Process fight positive no our second carry.",
+        "bio": "Road pass decide court happy. You quality sometimes teacher build."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
