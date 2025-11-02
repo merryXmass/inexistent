@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Kennedy",
+    "age": 113,
+    "address": {
+        "street": "Murphy Center",
+        "city": "North Justin",
+        "state": "Tennessee",
+        "zip": "43568"
+    },
+    "contact": {
+        "phone": "(499)824-4049x22572",
+        "servicePhone": "800904656"
+    },
+    "birthday": "1912-03-12",
+    "ip": "140.135.186.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish few life focus establish chair main. Claim rock beautiful body agreement.\nAlone against even technology generation bring we. Health describe much eye son.",
+        "bio": "Here thing parent federal hope. And method some analysis bad. Raise by see.\nSocial figure nothing represent their spring never decision. Probably concern present."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
