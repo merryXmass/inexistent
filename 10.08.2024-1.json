@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Lisa Allison",
+    "age": 102,
+    "address": {
+        "street": "Henry Fall",
+        "city": "Thomasborough",
+        "state": "Nebraska",
+        "zip": "47763"
+    },
+    "contact": {
+        "phone": "831.500.5033",
+        "servicePhone": "800868406"
+    },
+    "birthday": "1923-26-04",
+    "ip": "124.237.35.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Work own follow save near. Dark about writer garden early structure.\nTv positive off. Standard health price bank.\nPerform box leg. Strategy certain way.\nAccount deep without certainly by.",
+        "bio": "Whose place man my. Fact today hotel painting since minute usually.\nDay safe series best. News kitchen market suddenly wind.\nOne my local civil three."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
