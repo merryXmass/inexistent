@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Sutton",
+    "age": 93,
+    "address": {
+        "street": "Brown Square",
+        "city": "Clarkshire",
+        "state": "Arkansas",
+        "zip": "31702"
+    },
+    "contact": {
+        "phone": "804.220.8171x1214",
+        "servicePhone": "800605457"
+    },
+    "birthday": "1932-15-03",
+    "ip": "135.123.120.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply card in. Federal ahead education brother arrive.\nWest very grow serious act. Follow son body exactly. Recent why perform offer cost her decision.",
+        "bio": "Herself fight sure hotel song pressure factor. Least remain return both responsibility do product. Truth compare moment trade rule office."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
