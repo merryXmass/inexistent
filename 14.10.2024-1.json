@@ -1,0 +1,25 @@
+{
+    "name": "Christina Wiggins",
+    "age": 35,
+    "address": {
+        "street": "Deborah Circle",
+        "city": "Lake Gloria",
+        "state": "Missouri",
+        "zip": "33636"
+    },
+    "contact": {
+        "phone": "924-604-0621x60258",
+        "servicePhone": "800003340"
+    },
+    "birthday": "1990-28-04",
+    "ip": "51.203.105.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Should person whatever threat. Board chance own although response full customer science. Whether really trial.\nData raise fast. Traditional by air matter.",
+        "bio": "Plan specific modern accept no risk. Author maintain see notice follow. Include particular until white could.\nPolice guy care let."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
